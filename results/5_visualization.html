@@ -1,0 +1,189 @@
+<style>
+.lx-highlight { position: relative; border-radius:3px; padding:1px 2px;}
+.lx-highlight .lx-tooltip {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  background: #333;
+  color: #fff;
+  text-align: left;
+  border-radius: 4px;
+  padding: 6px 8px;
+  position: absolute;
+  z-index: 1000;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  max-width: 240px;
+  white-space: normal;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.lx-highlight:hover .lx-tooltip { visibility: visible; opacity:1; }
+.lx-animated-wrapper { max-width: 100%; font-family: Arial, sans-serif; }
+.lx-controls {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 8px;
+  padding: 12px; margin-bottom: 16px;
+}
+.lx-button-row {
+  display: flex; justify-content: center; gap: 8px; margin-bottom: 12px;
+}
+.lx-control-btn {
+  background: #4285f4; color: white; border: none; border-radius: 4px;
+  padding: 8px 16px; cursor: pointer; font-size: 13px; font-weight: 500;
+  transition: background-color 0.2s;
+}
+.lx-control-btn:hover { background: #3367d6; }
+.lx-progress-container {
+  margin-bottom: 8px;
+}
+.lx-progress-slider {
+  width: 100%; margin: 0; appearance: none; height: 6px;
+  background: #ddd; border-radius: 3px; outline: none;
+}
+.lx-progress-slider::-webkit-slider-thumb {
+  appearance: none; width: 18px; height: 18px; background: #4285f4;
+  border-radius: 50%; cursor: pointer;
+}
+.lx-progress-slider::-moz-range-thumb {
+  width: 18px; height: 18px; background: #4285f4; border-radius: 50%;
+  cursor: pointer; border: none;
+}
+.lx-status-text {
+  text-align: center; font-size: 12px; color: #666; margin-top: 4px;
+}
+.lx-text-window {
+  font-family: monospace; white-space: pre-wrap; border: 1px solid #90caf9;
+  padding: 12px; max-height: 260px; overflow-y: auto; margin-bottom: 12px;
+  line-height: 1.6;
+}
+.lx-attributes-panel {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 6px;
+  padding: 8px 10px; margin-top: 8px; font-size: 13px;
+}
+.lx-current-highlight {
+  border-bottom: 4px solid #ff4444;
+  font-weight: bold;
+  animation: lx-pulse 1s ease-in-out;
+}
+@keyframes lx-pulse {
+  0% { text-decoration-color: #ff4444; }
+  50% { text-decoration-color: #ff0000; }
+  100% { text-decoration-color: #ff4444; }
+}
+.lx-legend {
+  font-size: 12px; margin-bottom: 8px;
+  padding-bottom: 8px; border-bottom: 1px solid #e0e0e0;
+}
+.lx-label {
+  display: inline-block;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin-right: 4px;
+  color: #000;
+}
+.lx-attr-key {
+  font-weight: 600;
+  color: #1565c0;
+  letter-spacing: 0.3px;
+}
+.lx-attr-value {
+  font-weight: 400;
+  opacity: 0.85;
+  letter-spacing: 0.2px;
+}
+
+/* Add optimizations with larger fonts and better readability for GIFs */
+.lx-gif-optimized .lx-text-window { font-size: 16px; line-height: 1.8; }
+.lx-gif-optimized .lx-attributes-panel { font-size: 15px; }
+.lx-gif-optimized .lx-current-highlight { text-decoration-thickness: 4px; }
+</style>
+<div class="lx-animated-wrapper lx-gif-optimized">
+  <div class="lx-attributes-panel">
+    <div class="lx-legend">Highlights Legend: <span class="lx-label" style="background-color:#D2E3FC;">degree_tittle</span> <span class="lx-label" style="background-color:#C8E6C9;">educative institution</span></div>
+    <div id="attributesContainer"></div>
+  </div>
+  <div class="lx-text-window" id="textWindow">
+    g     Feb 2006   to   Current      Company Name   －   City  ,   State     Perform component debugging on the complex android mobile technology products with Android Debug commands.  Bring up ongoing reliability lab for the android device compliance testing that includes tumble test, drop test, button cycling test, thermal testing and humidity environment testing.  <span class="lx-highlight lx-current-highlight" data-idx="0" style="background-color:#D2E3FC;">Troubleshoot and perform final root cause failure analysis on the component level</span> for Riverbed Steelhead, Sturgeons, and Interceptors WAN optimization hardware appliances.  Responsible to perform <span class="lx-highlight" data-idx="1" style="background-color:#D2E3FC;">functional test and system level validation</span>, <span class="lx-highlight" data-idx="2" style="background-color:#D2E3FC;">Report directly to the customer&#x27;s quality engineering department with final failure analysis data results on RMA/FA systems</span>.  Manage RMA returns and process orders.  Perform incoming quality check on the RMA systems.  Upgrade firmware or software if required.  Use test equipment tools Digital/Analog meters, Signal Generators, Oscilloscope Tektronix TDS 3052, Fluke 26III True RMS MM meter to find root cause on the electrical circuits.  TestExpert CAD for signal view.  Directly work with customer&#x27;s engineers to resolve all test related issues and act as primary <span class="lx-highlight" data-idx="3" style="background-color:#D2E3FC;">technical customer interface</span>.  Prepare and develop <span class="lx-highlight" data-idx="4" style="background-color:#D2E3FC;">test</span> process procedures and disseminate <span class="lx-highlight" data-idx="5" style="background-color:#D2E3FC;">test</span>-engineering standards for developed <span class="lx-highlight" data-idx="6" style="background-color:#D2E3FC;">test</span> systems.  Measure and control test debug WIP.  Stay abreast of technology trends.  Design, develop, maintain test procedures, and tester software for electronic circuit board production.  Support junior technicians with failure analysis, tester debugging, reduction of intermittent failures.  Review test equipment designs, data and RMA issues with customers regularly.  Support backend production floor with BOM breakdown for Intel X-86 server platform, Created Visual Aids.  work instructions for assemblies from frontend to backend.  Properly implement ECO, ECN, Deviations, SPIs and ETN rework on the production floor.  Design barcode labels with loftware design software for assemblies and subassemblies.  Create MES routes for the assemblies and controlled process verification in the MES system.  Bronze Six Sigma certified.  Participate in Lean manufacturing eg.  The 5S&#x27;s, Kaizen Blitz or Events, QRQC, Workflow Analysis, Layouts &amp; workcell design, Kanban, Simulated continuous flow, De-bottlenecking, Takt Time and other process related improvements, FPY reports for test matrix, Test Debug WIP reports.  Applied Lean Six Sigma methodologies to improve production process.  Work with Test and Manufacturing engineering departments for DFT and developed test programs.  Extensive experience in <span class="lx-highlight" data-idx="7" style="background-color:#C8E6C9;">NPI environment</span> and NPI process improvements, customer&#x27;s NPI projects portfolio includes McAfee, Riverbed, HP, Silverspring networks, NEC, Cisco, Pocketfinder, Sunpower &amp; Sable networks.  Traveled domestic and overseas to coach diagnostic technicians for new customers and existing customer product lines.         Integration System Engineer     Jul 2005   to   Feb 2006      Company Name   －   City  ,   State     Responsible to create proposals, design Security Access Control, CCTV Surveillance System and Alarm Systems for Government, Commercial, and Residential customers.  Provided Technical Support to Field Technicians and customers.  Install GPS tracking devices on fleet vehicles.         Lab Technician     Apr 2003   to   Jul 2005      Company Name   －   City  ,   State     Work directly with the company&#x27;s Vice President of engineering on the development of alarm verification VIT system.  Support development of new production and R&amp;D engineering department overseas with BOM breakdown, Visual Aids, Schematics improvements and US FCC compliance requirements.  Daily job duties included test and Troubleshoot CCTV Security products.  Performed electrical conformance testing with Agilent 83480A Digital Communication Analyzer.  Introduce new product lines to the customer and marketing department.  Provided Technical Support on all company products on phone and via email.         Test Technician III     Jan 2002   to   Mar 2003      Company Name   －   City  ,   State     Test and troubleshoot flat touch screens and report daily test reports to engineering department.  Trained new employees to perform task on assembly lines.         Production Test Technician II     Oct 2000   to   Nov 2001      Company Name   －   City  ,   State     Certified WWOPS Final Analysis Manufactured Training.  Ability to Test and Debugged all SUNFIRE mid and high series servers.  Generate daily work report on failed CPU boards and other components.  Experience in Assembly line, Kitting and pack out.  Assisted Manufacturing Engineers to installed and tested new features on a servers.  Interpret and very familiar with SUN Microsystems technical docs on Netscape interanet.         Test Technician I     Mar 1999   to   Sep 2000      Company Name   －   City  ,   State     Directly work with Engineers on new customer products for Telecommunication Servers.  Performed test and repaired bad main boards, worked on SMT machines on a production.         Education      BSEE     2016     Northwestern Polyphonic University   －   City  ,   State            Associate Degree  ,   Physics, Chemistry and Mathematics   2001     D.A.V. College Jalandhar City          GPA:   GPA: 4.0   GPA: 4.0       AAS Degree  ,   <span class="lx-highlight" data-idx="8" style="background-color:#D2E3FC;">Electronics Technology</span>    <span class="lx-highlight" data-idx="9" style="background-color:#C8E6C9;">Heald College</span> School of Technology   －   City  ,   State     Electronics Technology         Skills    Assembly, automation, Cable Modems, Cabling, CAD, Cat5, Cisco, coach, hardware, CPU, DC, debugging, DFT, Design software, electronics, email, features, functional, Government, GPS, HP, Intel, Linux, Logic Analyzer, Mac OS, marketing, McAfee, MES, Access, Win 7, Windows XP, NEC, Netscape, Network, Networking, Networking Essentials, networks, OS, optimization, Oscilloscope, OSI, PC Hardware Installation, PC Software, PC Troubleshooting, proposals, Python, quality, reading, Red Hat, RMS, Routers, routing, Schematics, Servers, Shell Programming, Script, Scripting, Signal Generators, Six Sigma, Solaris, soldering, SQL Server, SUN Microsystems, Switches, TCP/IP, TDS, Technical Support, Telecommunication, phone, test equipment, Troubleshoot, Troubleshooting, UNIX, Upgrade, validation, View, WAN, Workflow Analysis, X-86   
+  </div>
+  <div class="lx-controls">
+    <div class="lx-button-row">
+      <button class="lx-control-btn" onclick="playPause()">▶️ Play</button>
+      <button class="lx-control-btn" onclick="prevExtraction()">⏮ Previous</button>
+      <button class="lx-control-btn" onclick="nextExtraction()">⏭ Next</button>
+    </div>
+    <div class="lx-progress-container">
+      <input type="range" id="progressSlider" class="lx-progress-slider"
+             min="0" max="9" value="0"
+             onchange="jumpToExtraction(this.value)">
+    </div>
+    <div class="lx-status-text">
+      Entity <span id="entityInfo">1/10</span> |
+      Pos <span id="posInfo">[367-448]</span>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const extractions = [{"index": 0, "class": "degree_tittle", "text": "Troubleshoot and perform final root cause failure analysis on the component level", "color": "#D2E3FC", "startPos": 367, "endPos": 448, "beforeText": "r the android device compliance testing that includes tumble test, drop test, button cycling test, thermal testing and humidity environment testing.  ", "extractionText": "Troubleshoot and perform final root cause failure analysis on the component level", "afterText": " for Riverbed Steelhead, Sturgeons, and Interceptors WAN optimization hardware appliances.  Responsible to perform functional test and system level va", "attributesHtml": "<div><strong>class:</strong> degree_tittle</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">degree</span>}</div>"}, {"index": 1, "class": "degree_tittle", "text": "Functional test and system level validation", "color": "#D2E3FC", "startPos": 563, "endPos": 606, "beforeText": "ure analysis on the component level for Riverbed Steelhead, Sturgeons, and Interceptors WAN optimization hardware appliances.  Responsible to perform ", "extractionText": "functional test and system level validation", "afterText": ", Report directly to the customer&#x27;s quality engineering department with final failure analysis data results on RMA/FA systems.  Manage RMA returns and", "attributesHtml": "<div><strong>class:</strong> degree_tittle</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">degree</span>}</div>"}, {"index": 2, "class": "degree_tittle", "text": "Report directly to the customer's quality engineering department with final failure analysis data results on RMA/FA systems", "color": "#D2E3FC", "startPos": 608, "endPos": 731, "beforeText": "bed Steelhead, Sturgeons, and Interceptors WAN optimization hardware appliances.  Responsible to perform functional test and system level validation, ", "extractionText": "Report directly to the customer&#x27;s quality engineering department with final failure analysis data results on RMA/FA systems", "afterText": ".  Manage RMA returns and process orders.  Perform incoming quality check on the RMA systems.  Upgrade firmware or software if required.  Use test equ", "attributesHtml": "<div><strong>class:</strong> degree_tittle</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">degree</span>}</div>"}, {"index": 3, "class": "degree_tittle", "text": "Technical Customer Interface", "color": "#D2E3FC", "startPos": 1174, "endPos": 1202, "beforeText": " electrical circuits.  TestExpert CAD for signal view.  Directly work with customer&#x27;s engineers to resolve all test related issues and act as primary ", "extractionText": "technical customer interface", "afterText": ".  Prepare and develop test process procedures and disseminate test-engineering standards for developed test systems.  Measure and control test debug ", "attributesHtml": "<div><strong>class:</strong> degree_tittle</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">false positive, not a degree title</span>}</div>"}, {"index": 4, "class": "degree_tittle", "text": "Test Procedures", "color": "#D2E3FC", "startPos": 1225, "endPos": 1229, "beforeText": "ew.  Directly work with customer&#x27;s engineers to resolve all test related issues and act as primary technical customer interface.  Prepare and develop ", "extractionText": "test", "afterText": " process procedures and disseminate test-engineering standards for developed test systems.  Measure and control test debug WIP.  Stay abreast of techn", "attributesHtml": "<div><strong>class:</strong> degree_tittle</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">Software</span>}</div>"}, {"index": 5, "class": "degree_tittle", "text": "Test Debug", "color": "#D2E3FC", "startPos": 1265, "endPos": 1269, "beforeText": "eers to resolve all test related issues and act as primary technical customer interface.  Prepare and develop test process procedures and disseminate ", "extractionText": "test", "afterText": "-engineering standards for developed test systems.  Measure and control test debug WIP.  Stay abreast of technology trends.  Design, develop, maintain", "attributesHtml": "<div><strong>class:</strong> degree_tittle</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">Software</span>}</div>"}, {"index": 6, "class": "degree_tittle", "text": "Test Equipment", "color": "#D2E3FC", "startPos": 1306, "endPos": 1310, "beforeText": "nd act as primary technical customer interface.  Prepare and develop test process procedures and disseminate test-engineering standards for developed ", "extractionText": "test", "afterText": " systems.  Measure and control test debug WIP.  Stay abreast of technology trends.  Design, develop, maintain test procedures, and tester software for", "attributesHtml": "<div><strong>class:</strong> degree_tittle</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">Software</span>}</div>"}, {"index": 7, "class": "educative institution", "text": "NPI environment", "color": "#C8E6C9", "startPos": 2614, "endPos": 2629, "beforeText": "o improve production process.  Work with Test and Manufacturing engineering departments for DFT and developed test programs.  Extensive experience in ", "extractionText": "NPI environment", "afterText": " and NPI process improvements, customer&#x27;s NPI projects portfolio includes McAfee, Riverbed, HP, Silverspring networks, NEC, Cisco, Pocketfinder, Sunpo", "attributesHtml": "<div><strong>class:</strong> educative institution</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">Environment</span>}</div>"}, {"index": 8, "class": "degree_tittle", "text": "Electronics Technology", "color": "#D2E3FC", "startPos": 5328, "endPos": 5350, "beforeText": "ate Degree  ,   Physics, Chemistry and Mathematics   2001     D.A.V. College Jalandhar City          GPA:   GPA: 4.0   GPA: 4.0       AAS Degree  ,   ", "extractionText": "Electronics Technology", "afterText": "    Heald College School of Technology   \uff0d   City  ,   State     Electronics Technology         Skills    Assembly, automation, Cable Modems, Cabling,", "attributesHtml": "<div><strong>class:</strong> degree_tittle</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">Degree</span>}</div>"}, {"index": 9, "class": "educative institution", "text": "Heald College", "color": "#C8E6C9", "startPos": 5354, "endPos": 5367, "beforeText": "hemistry and Mathematics   2001     D.A.V. College Jalandhar City          GPA:   GPA: 4.0   GPA: 4.0       AAS Degree  ,   Electronics Technology    ", "extractionText": "Heald College", "afterText": " School of Technology   \uff0d   City  ,   State     Electronics Technology         Skills    Assembly, automation, Cable Modems, Cabling, CAD, Cat5, Cisco", "attributesHtml": "<div><strong>class:</strong> educative institution</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">University</span>}</div>"}];
+    let currentIndex = 0;
+    let isPlaying = false;
+    let animationInterval = null;
+    let animationSpeed = 1.0;
+
+    function updateDisplay() {
+      const extraction = extractions[currentIndex];
+      if (!extraction) return;
+
+      document.getElementById('attributesContainer').innerHTML = extraction.attributesHtml;
+      document.getElementById('entityInfo').textContent = (currentIndex + 1) + '/' + extractions.length;
+      document.getElementById('posInfo').textContent = '[' + extraction.startPos + '-' + extraction.endPos + ']';
+      document.getElementById('progressSlider').value = currentIndex;
+
+      const playBtn = document.querySelector('.lx-control-btn');
+      if (playBtn) playBtn.textContent = isPlaying ? '⏸ Pause' : '▶️ Play';
+
+      const prevHighlight = document.querySelector('.lx-text-window .lx-current-highlight');
+      if (prevHighlight) prevHighlight.classList.remove('lx-current-highlight');
+      const currentSpan = document.querySelector('.lx-text-window span[data-idx="' + currentIndex + '"]');
+      if (currentSpan) {
+        currentSpan.classList.add('lx-current-highlight');
+        currentSpan.scrollIntoView({block: 'center', behavior: 'smooth'});
+      }
+    }
+
+    function nextExtraction() {
+      currentIndex = (currentIndex + 1) % extractions.length;
+      updateDisplay();
+    }
+
+    function prevExtraction() {
+      currentIndex = (currentIndex - 1 + extractions.length) % extractions.length;
+      updateDisplay();
+    }
+
+    function jumpToExtraction(index) {
+      currentIndex = parseInt(index);
+      updateDisplay();
+    }
+
+    function playPause() {
+      if (isPlaying) {
+        clearInterval(animationInterval);
+        isPlaying = false;
+      } else {
+        animationInterval = setInterval(nextExtraction, animationSpeed * 1000);
+        isPlaying = true;
+      }
+      updateDisplay();
+    }
+
+    window.playPause = playPause;
+    window.nextExtraction = nextExtraction;
+    window.prevExtraction = prevExtraction;
+    window.jumpToExtraction = jumpToExtraction;
+
+    updateDisplay();
+  })();
+</script>

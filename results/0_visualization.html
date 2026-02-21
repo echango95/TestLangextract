@@ -1,0 +1,189 @@
+<style>
+.lx-highlight { position: relative; border-radius:3px; padding:1px 2px;}
+.lx-highlight .lx-tooltip {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  background: #333;
+  color: #fff;
+  text-align: left;
+  border-radius: 4px;
+  padding: 6px 8px;
+  position: absolute;
+  z-index: 1000;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  max-width: 240px;
+  white-space: normal;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.lx-highlight:hover .lx-tooltip { visibility: visible; opacity:1; }
+.lx-animated-wrapper { max-width: 100%; font-family: Arial, sans-serif; }
+.lx-controls {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 8px;
+  padding: 12px; margin-bottom: 16px;
+}
+.lx-button-row {
+  display: flex; justify-content: center; gap: 8px; margin-bottom: 12px;
+}
+.lx-control-btn {
+  background: #4285f4; color: white; border: none; border-radius: 4px;
+  padding: 8px 16px; cursor: pointer; font-size: 13px; font-weight: 500;
+  transition: background-color 0.2s;
+}
+.lx-control-btn:hover { background: #3367d6; }
+.lx-progress-container {
+  margin-bottom: 8px;
+}
+.lx-progress-slider {
+  width: 100%; margin: 0; appearance: none; height: 6px;
+  background: #ddd; border-radius: 3px; outline: none;
+}
+.lx-progress-slider::-webkit-slider-thumb {
+  appearance: none; width: 18px; height: 18px; background: #4285f4;
+  border-radius: 50%; cursor: pointer;
+}
+.lx-progress-slider::-moz-range-thumb {
+  width: 18px; height: 18px; background: #4285f4; border-radius: 50%;
+  cursor: pointer; border: none;
+}
+.lx-status-text {
+  text-align: center; font-size: 12px; color: #666; margin-top: 4px;
+}
+.lx-text-window {
+  font-family: monospace; white-space: pre-wrap; border: 1px solid #90caf9;
+  padding: 12px; max-height: 260px; overflow-y: auto; margin-bottom: 12px;
+  line-height: 1.6;
+}
+.lx-attributes-panel {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 6px;
+  padding: 8px 10px; margin-top: 8px; font-size: 13px;
+}
+.lx-current-highlight {
+  border-bottom: 4px solid #ff4444;
+  font-weight: bold;
+  animation: lx-pulse 1s ease-in-out;
+}
+@keyframes lx-pulse {
+  0% { text-decoration-color: #ff4444; }
+  50% { text-decoration-color: #ff0000; }
+  100% { text-decoration-color: #ff4444; }
+}
+.lx-legend {
+  font-size: 12px; margin-bottom: 8px;
+  padding-bottom: 8px; border-bottom: 1px solid #e0e0e0;
+}
+.lx-label {
+  display: inline-block;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin-right: 4px;
+  color: #000;
+}
+.lx-attr-key {
+  font-weight: 600;
+  color: #1565c0;
+  letter-spacing: 0.3px;
+}
+.lx-attr-value {
+  font-weight: 400;
+  opacity: 0.85;
+  letter-spacing: 0.2px;
+}
+
+/* Add optimizations with larger fonts and better readability for GIFs */
+.lx-gif-optimized .lx-text-window { font-size: 16px; line-height: 1.8; }
+.lx-gif-optimized .lx-attributes-panel { font-size: 15px; }
+.lx-gif-optimized .lx-current-highlight { text-decoration-thickness: 4px; }
+</style>
+<div class="lx-animated-wrapper lx-gif-optimized">
+  <div class="lx-attributes-panel">
+    <div class="lx-legend">Highlights Legend: <span class="lx-label" style="background-color:#D2E3FC;">degree_tittle</span> <span class="lx-label" style="background-color:#C8E6C9;">educative institution</span></div>
+    <div id="attributesContainer"></div>
+  </div>
+  <div class="lx-text-window" id="textWindow">
+    of contact for Vendor, OSSR, PM, Buyer, Planner and Manager for many part issues.  Initiate stock purge of suspected discrepant material and coordinate the inspection and disposition of the material.  Manage weekly MRB meetings and provide weekly DMR disposition metrics.  Work with suppliers to resolve issues with parts found on the manufacturing floor.  Effectively manage all DMR/RTS material initiated by test, remotes and build activities.  Support the &quot;TXZ cover recycle&quot; effort through SR initiation and material preparation for shipment to Japan.          Company Name    City  ,   State    Consultant   12/2012         Analyzed and determined factors affecting networking needs including hardware and attenuation/interference.  Set up dual network infrastructure utilizing both wired and wireless routers.  Austin Free-Net									Dec 2012.  Assist in the design of deployment server for the distribution of updates to various computer labs.          Company Name    City  ,   State    Engineering Technician   01/2011   to   12/2013       Maintain documentation and records.  Analyze documentation to ensure production accuracy.  Managed incoming product and shipping process.  Assist Manufacturing Engineering team on new product production and quality procedures.  Review production orders and provide updates to ensure production accuracy.          Company Name    City  ,   State    Manufacturing Lead   07/2004   to   12/2010       Analyzed production orders and schedules to ascertain types, quantities and specifications.  Planned production operations, establishing priorities and sequences.  Utilized Microsoft Office to document and update status reports.  Analyzed production reports and resolved operational and manufacturing problems to ensure scheduling needs.  Provided training, supervision and logistics coordination.  Maintain training certification and documentation.  Aligned internal resources to achieve on-time and budget performance objectives.  Analyzed reports and consulted with quality, management, and engineering personnel to solve problems.  Interface with customer to monitor project progress and cost.  Assisted in administration of software database.  Installation of network systems.  Assisted in implementing production software in a high volume manufacturing environment.  Coordinate product transition and support team.          Education        <span class="lx-highlight lx-current-highlight" data-idx="0" style="background-color:#D2E3FC;">Business Administration</span>   2019     <span class="lx-highlight" data-idx="1" style="background-color:#C8E6C9;">University of Phoenix</span>	Texas          Business Administration        Professional Affiliations    Information Systems Security Association (ISSA)      Skills    budget, hardware, network systems, database, Dec, documentation, inspection, logistics, meetings, MS Excel, Microsoft Office, Outlook, PowerPoint, network, networking, Operating Systems, Oracle, personnel, presentations, progress, quality, Maintain documentation, routers, safety, scheduling, shipping, spreadsheets, supervision   
+  </div>
+  <div class="lx-controls">
+    <div class="lx-button-row">
+      <button class="lx-control-btn" onclick="playPause()">▶️ Play</button>
+      <button class="lx-control-btn" onclick="prevExtraction()">⏮ Previous</button>
+      <button class="lx-control-btn" onclick="nextExtraction()">⏭ Next</button>
+    </div>
+    <div class="lx-progress-container">
+      <input type="range" id="progressSlider" class="lx-progress-slider"
+             min="0" max="1" value="0"
+             onchange="jumpToExtraction(this.value)">
+    </div>
+    <div class="lx-status-text">
+      Entity <span id="entityInfo">1/2</span> |
+      Pos <span id="posInfo">[2395-2418]</span>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const extractions = [{"index": 0, "class": "degree_tittle", "text": "Business Administration", "color": "#D2E3FC", "startPos": 2395, "endPos": 2418, "beforeText": "plementing production software in a high volume manufacturing environment.  Coordinate product transition and support team.          Education        ", "extractionText": "Business Administration", "afterText": "   2019     University of Phoenix\tTexas          Business Administration        Professional Affiliations    Information Systems Security Association ", "attributesHtml": "<div><strong>class:</strong> degree_tittle</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">Degree</span>}</div>"}, {"index": 1, "class": "educative institution", "text": "University of Phoenix", "color": "#C8E6C9", "startPos": 2430, "endPos": 2451, "beforeText": " high volume manufacturing environment.  Coordinate product transition and support team.          Education        Business Administration   2019     ", "extractionText": "University of Phoenix", "afterText": "\tTexas          Business Administration        Professional Affiliations    Information Systems Security Association (ISSA)      Skills    budget, har", "attributesHtml": "<div><strong>class:</strong> educative institution</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">confidence</span>: <span class=\"lx-attr-value\">high</span>, <span class=\"lx-attr-key\">type</span>: <span class=\"lx-attr-value\">University</span>}</div>"}];
+    let currentIndex = 0;
+    let isPlaying = false;
+    let animationInterval = null;
+    let animationSpeed = 1.0;
+
+    function updateDisplay() {
+      const extraction = extractions[currentIndex];
+      if (!extraction) return;
+
+      document.getElementById('attributesContainer').innerHTML = extraction.attributesHtml;
+      document.getElementById('entityInfo').textContent = (currentIndex + 1) + '/' + extractions.length;
+      document.getElementById('posInfo').textContent = '[' + extraction.startPos + '-' + extraction.endPos + ']';
+      document.getElementById('progressSlider').value = currentIndex;
+
+      const playBtn = document.querySelector('.lx-control-btn');
+      if (playBtn) playBtn.textContent = isPlaying ? '⏸ Pause' : '▶️ Play';
+
+      const prevHighlight = document.querySelector('.lx-text-window .lx-current-highlight');
+      if (prevHighlight) prevHighlight.classList.remove('lx-current-highlight');
+      const currentSpan = document.querySelector('.lx-text-window span[data-idx="' + currentIndex + '"]');
+      if (currentSpan) {
+        currentSpan.classList.add('lx-current-highlight');
+        currentSpan.scrollIntoView({block: 'center', behavior: 'smooth'});
+      }
+    }
+
+    function nextExtraction() {
+      currentIndex = (currentIndex + 1) % extractions.length;
+      updateDisplay();
+    }
+
+    function prevExtraction() {
+      currentIndex = (currentIndex - 1 + extractions.length) % extractions.length;
+      updateDisplay();
+    }
+
+    function jumpToExtraction(index) {
+      currentIndex = parseInt(index);
+      updateDisplay();
+    }
+
+    function playPause() {
+      if (isPlaying) {
+        clearInterval(animationInterval);
+        isPlaying = false;
+      } else {
+        animationInterval = setInterval(nextExtraction, animationSpeed * 1000);
+        isPlaying = true;
+      }
+      updateDisplay();
+    }
+
+    window.playPause = playPause;
+    window.nextExtraction = nextExtraction;
+    window.prevExtraction = prevExtraction;
+    window.jumpToExtraction = jumpToExtraction;
+
+    updateDisplay();
+  })();
+</script>

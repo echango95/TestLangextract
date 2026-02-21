@@ -1,0 +1,4 @@
+langextract
+pandas
+pdfplumber
+kagglehub
